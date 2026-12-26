@@ -1,0 +1,13 @@
+region,customer_id,revenue,rnk
+East,117,643100,1
+East,186,519300,2
+East,86,481800,3
+North,40,519100,1
+North,11,514400,2
+North,162,476100,3
+South,27,569300,1
+South,171,519500,2
+South,115,515000,3
+West,98,486600,1
+West,23,474100,2
+West,124,448100,3
